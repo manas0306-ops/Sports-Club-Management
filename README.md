@@ -11,7 +11,7 @@ python -m uvicorn main:app --host 127.0.0.1 --port 8000
 Open http://127.0.0.1:8000. Use **Member sign in → Demo credentials** to fill an account. The demo password is **password123**. The seeded bar register is open. Times in the club calendar are India Standard Time. All prices are in INR. Cash, card and UPI record tenders locally. No bank or email service is required.
 
 ## Suggested demo
-
+"  "
 1. Sign in as silver@club.com. Choose tomorrow's tennis court. A ₹600 session costs ₹300. Try the overlapping half-hour start from a separate account. Cancel the first session to release it.
 2. Choose Friday at 18:00 or 19:00 to join a free eight-seat social session. Adjacent overlapping private starts are blocked.
 3. Order the last Pro Carbon Racket for pickup. Sign in as shop@club.com and find the order in the fulfilment queue. Adjust stock to receive additional units.
